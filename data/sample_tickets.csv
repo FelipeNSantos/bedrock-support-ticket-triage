@@ -1,0 +1,9 @@
+ticket_id,subject,body
+1,Login not working,"I cannot log into my account since yesterday, it keeps saying invalid credentials even though I reset my password."
+2,Invoice issue,"The amount on my last invoice is wrong, I'm being charged twice for the same month and support chat did not solve it."
+3,Slow performance,"The application is extremely slow when I try to load the dashboard and it often times out during business hours."
+4,Account suspended,"My account was suddenly suspended without any explanation and I need urgent access for a client presentation this afternoon."
+5,Cannot update payment method,"I'm trying to update my credit card details but the system keeps showing an unknown error and does not save the changes."
+6,API authentication error,"Our integration started failing with 401 errors on the API this morning, even though the API key has not changed."
+7,Data export failing,"When I export reports to CSV, the file is empty or missing several rows of data from last week."
+8,Notifications not received,"I stopped receiving email notifications about new tasks, but they are enabled in my settings."
